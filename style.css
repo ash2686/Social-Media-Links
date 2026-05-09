@@ -54,5 +54,6 @@ a:active {
 @media (max-width: 768px) {
  .main-container{
     grid-template-columns: repeat(3,1fr);
+    font-size: .5rem;
  }
 }
